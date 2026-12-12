@@ -1,16 +1,13 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=200&section=header&text=MENDOU.exe+DEV&fontSize=70" />
 </p>
-
 <h1 align="center"><img src="https://raw.githubusercontent.com/jimuelportugal/jimuelportugal/main/IRyS.png" alt="IRyS" width="40" /> Hi, I'm JIMUEL L. PORTUGAL</h1>
-
-<img src="https://github-profile-trophy.vercel.app/?username=jimuelportugal&theme=tokyonight&column=7" alt="Trophies" />
 <!-- <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Flutter+Developer;Japanese+Language+Learner;NextJS+Student;MENDOU.exe+Lead" alt="Typing SVG" />
 </p> -->
 
-- 🚀 I’m currently working on [KANADEV](https://github.com/jimuelportugal/KANADEV_APP) and [YTDLP](https://github.com/jimuelportugal/YTDLP)
-- 📫 How to reach me: **anonymous0358798@gmail.com**
+- 🚀 I’m currently working on [KANADEV](https://github.com/jimuelportugal/KANADEV_APP), [YTDLP](https://github.com/jimuelportugal/YTDLP) and my own LINUX [Dotfile](https://github.com/jimuelportugal/.dofile)
+- 📫 How to reach me: **mendou.exe@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -32,9 +29,32 @@
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
   <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a>
-</p>
+
 <hr>
-<div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=jimuelportugal&show_icons=true&theme=tokyonight" alt="jimuelportugal stats" />
-  <!-- <img height="165" src="https://github-readme-streak-stats.vercel.app/?user=jimuelportugal&theme=tokyonight" alt="jimuelportugal streak" /> -->
-</div>
+<h3 align="left">Git branching strategy</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Branch / Prefix</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>feat/</code></td>
+      <td>Developing new features, enhancements, or major additions (e.g., <code>feat/user-auth</code>).</td>
+    </tr>
+    <tr>
+      <td><code>fix/</code></td>
+      <td>Resolving bugs, broken behavior, or regressions (e.g., <code>fix/login-redirect</code>).</td>
+    </tr>
+    <tr>
+      <td><code>integration</code></td>
+      <td>Shared workspace where individual <code>feat/</code> and <code>fix/</code> branches are combined and tested together for merge conflicts or broken interactions.</td>
+    </tr>
+    <tr>
+      <td><code>staging</code></td>
+      <td>Pre-production mirror of the live app used for final QA, end-to-end testing, and client/team sign-off before release.</td>
+    </tr>
+  </tbody>
+</table>
